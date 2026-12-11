@@ -3,11 +3,12 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2024-05-09 11:58+0000\n"
 "Last-Translator: Jack Wu <jack.wu@tast.com.tw>\n"
-"Language-Team: Chinese (Traditional) <https://translate.disciple.tools/"
-"projects/disciple-tools/disciple-tools-training/zh_Hant/>\n"
+"Language-Team: Chinese (Traditional Han script) <https://"
+"translate.disciple.tools/projects/disciple-tools/disciple-tools-training/"
+"zh_Hant/>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,8 +21,8 @@ msgid "Training Maps"
 msgstr "培訓地圖"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "培訓課程"
 
@@ -41,138 +42,138 @@ msgstr "培訓已開始"
 msgid "Training Completed"
 msgstr "培訓已完成"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "培訓"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "培訓管理員"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "所有培訓的管理員存取權限"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "倍增者"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "門徒工具管理員"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "管理員"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "標籤"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
 msgstr "將相關項目分類並用於篩選記錄的好用方法"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "關注"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "取消關注"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "任務"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "新增"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "系統中新增了培訓"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "已提議"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "此培訓已提議並正在初步討論中"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "已排程"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "此培訓已確認，已列入日曆。"
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "進行中"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "此培訓已確認，已列入日曆，或正在進行中。"
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "已完成"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "此培訓已成功完成"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "已暫停"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
 "the future."
 msgstr "此培訓目前處於暫停狀態。將來有可能重新排程。"
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "已關閉"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "此培訓將不再舉行。"
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "指派給"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "選擇負責報告此培訓的主要人員。"
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "培訓教練 / 植堂者"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -182,106 +183,106 @@ msgstr ""
 "植堂和/或指導此培訓的人員。只能將一人指派給培訓，但可以有多人擔任此培訓的教"
 "練/植堂者。"
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "需要更新"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "影片連結"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "視訊聊天服務連結"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "備註"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "關於培訓舉辦時間的備註"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "聚會時間"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "地點"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "此聯繫人所在的一般位置。"
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "地址"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "母培訓"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "衍生出此培訓的源頭培訓。"
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "同級培訓"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
 "indicate trainings that collaborate, are about to merge, recently split, etc."
 msgstr "非母子關係的相關培訓。可能表示合作、即將合併或最近分離的培訓等。"
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "子培訓"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "從此培訓衍生出的培訓。"
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "成員名單"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "參加此培訓的聯繫人成員。"
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "領袖"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "族群"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "此培訓所服務的族群。"
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "小組"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "成員人數"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -292,187 +293,161 @@ msgstr ""
 "此培訓的成員人數。在成員名單中新增或移除成員時會自動更新。可手動更改此數字以"
 "包含可能不在系統中但也是培訓成員的人員。"
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "領袖人數"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "以領袖身分參與的培訓"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "培訓的領袖"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "以學員身分參與的培訓"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "培訓的學員。"
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "其他"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "建立"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "選擇"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "若要新增成員，請點擊「建立」或「選擇」。"
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "從現有聯繫人新增成員"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
 "to this training."
 msgstr "在「成員名單」欄位中，輸入現有聯繫人的姓名，以將其新增至此培訓。"
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "關閉"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "已移除 %1$s：{%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "已新增 %1$s：{%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "已將 %1$s：{%2$s} 更新為 {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "指派給我"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "全部"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "預設篩選器"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "報告"
+#~ msgid "Reports"
+#~ msgstr "報告"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "小組總數"
+#~ msgid "Total Groups"
+#~ msgstr "小組總數"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "洗禮總數"
+#~ msgid "Total Baptisms"
+#~ msgstr "洗禮總數"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "國家"
+#~ msgid "Countries"
+#~ msgstr "國家"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "州/省"
+#~ msgid "States"
+#~ msgstr "州/省"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "縣/區"
+#~ msgid "Counties"
+#~ msgstr "縣/區"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "新增"
+#~ msgid "Add"
+#~ msgstr "新增"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "神奇連結"
+#~ msgid "Magic Links"
+#~ msgstr "神奇連結"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "複製連結"
+#~ msgid "copy link"
+#~ msgstr "複製連結"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "編輯表單"
+#~ msgid "edit form"
+#~ msgstr "編輯表單"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "報告"
+#~ msgid "report"
+#~ msgstr "報告"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "建立連結"
+#~ msgid "create link"
+#~ msgstr "建立連結"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "連結"
+#~ msgid "link"
+#~ msgstr "連結"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "在日曆上顯示"
+#~ msgid "show on calendar"
+#~ msgstr "在日曆上顯示"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "開放報名"
+#~ msgid "open registration"
+#~ msgstr "開放報名"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "新增"
+#~ msgid "add"
+#~ msgstr "新增"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "使用"
+#~ msgid "Use"
+#~ msgstr "使用"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "搜尋地點"
+#~ msgid "Search Location"
+#~ msgstr "搜尋地點"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "刪除地點"
+#~ msgid "Delete Location"
+#~ msgstr "刪除地點"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "開啟地圖"
+#~ msgid "Open Mapping"
+#~ msgstr "開啟地圖"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "清除"
+#~ msgid "clear"
+#~ msgstr "清除"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "報名參加培訓"
+#~ msgid "Register for Training"
+#~ msgstr "報名參加培訓"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "加入培訓"
+#~ msgid "Join Training"
+#~ msgstr "加入培訓"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "加入"
+#~ msgid "Join in"
+#~ msgstr "加入"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "清除"
+#~ msgid "Clear"
+#~ msgstr "清除"

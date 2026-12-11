@@ -3,7 +3,9 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
+"Language-Team: Dutch <https://translate.disciple.tools/projects/disciple-"
+"tools/disciple-tools-training/nl_NL/>\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,8 +17,8 @@ msgid "Training Maps"
 msgstr "Trainingskaarten"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Trainingen"
 
@@ -36,35 +38,35 @@ msgstr "Training gestart"
 msgid "Training Completed"
 msgstr "Training voltooid"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Training"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Trainingsbeheerder"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Beheerderstoegang tot alle trainingen"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Vermenigvuldiger"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools Admin"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Beheerder"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Tags"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -72,74 +74,74 @@ msgstr ""
 "Een handige manier om gerelateerde items te groeperen en kan worden gebruikt "
 "om de records te filteren"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Volgen"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Niet volgen"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Taken"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Nieuw"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Nieuwe training toegevoegd aan het systeem"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Voorgesteld"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "Deze training is voorgesteld en is in eerste gesprekken"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Gepland"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Deze training is bevestigd op de kalender."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Bezig"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Deze training is bevestigd, op de kalender of momenteel actief."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Compleet"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Deze training is met succes afgerond"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Onderbroken"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -148,32 +150,32 @@ msgstr ""
 "Dit contact staat momenteel in de wacht. Het heeft de potentie om in de "
 "toekomst gepland te worden."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Gesloten"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Deze training gaat niet meer door."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Toegewezen aan"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "Selecteer de hoofdpersoon die verantwoordelijk is voor het rapporteren van "
 "deze training."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Trainingscoach / gemeentestichter"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -184,59 +186,59 @@ msgstr ""
 "persoon worden toegewezen aan een training, terwijl meerdere mensen coach / "
 "gemeentestichter van deze training kunnen zijn."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Update vereist"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Video link"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Link naar videochatservice"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Opmerkingen"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Opmerkingen over wanneer de trainingen zullen plaatsvinden"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Vergadertijden"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Locaties"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "De algemene locatie waar deze contactpersoon zich bevindt."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Adres"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Oudertraining"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Een training die deze training lanceerde."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Peer-training"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -246,47 +248,47 @@ msgstr ""
 "duiden op trainingen die samenwerken, op het punt staan samen te gaan, "
 "onlangs opgesplitst, enz."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Kindtraining"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Een training die uit deze training is ontstaan."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Ledenlijst"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "De contacten die lid zijn van deze training."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Leiders"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Bevolkingsgroepen"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "De bevolkingsgroepen vertegenwoordigd door deze training."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Groepen"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Aantal leden"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -299,50 +301,50 @@ msgstr ""
 "Wijzig dit aantal handmatig om mensen op te nemen die mogelijk niet in het "
 "systeem zijn, maar ook lid zijn van de training."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Aantal leiders"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Training als leider"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Leider van een training"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Training als deelnemer"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Deelnemer aan een training."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Andere"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Aanmaken"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Selecteren"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Om nieuwe leden toe te voegen, klikt u op 'Aanmaken' of 'Selecteren'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Voeg leden toe vanuit bestaande contacten"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -351,137 +353,111 @@ msgstr ""
 "Typ in het veld 'Ledenlijst' de naam van een bestaand contact om deze aan "
 "deze training toe te voegen."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Sluiten"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "%1$s verwijderd: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "%1$s toegevoegd: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "%1$s bijgewerkt: {%2$s} naar {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Toegewezen aan mij"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Allemaal"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Standaardfilters"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Rapporten"
+#~ msgid "Reports"
+#~ msgstr "Rapporten"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Totaal groepen"
+#~ msgid "Total Groups"
+#~ msgstr "Totaal groepen"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Totaal dopen"
+#~ msgid "Total Baptisms"
+#~ msgstr "Totaal dopen"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Landen"
+#~ msgid "Countries"
+#~ msgstr "Landen"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Staten"
+#~ msgid "States"
+#~ msgstr "Staten"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Provincies"
+#~ msgid "Counties"
+#~ msgstr "Provincies"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Toevoegen"
+#~ msgid "Add"
+#~ msgstr "Toevoegen"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Magische links"
+#~ msgid "Magic Links"
+#~ msgstr "Magische links"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "link kopieren"
+#~ msgid "copy link"
+#~ msgstr "link kopieren"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "formulier bewerken"
+#~ msgid "edit form"
+#~ msgstr "formulier bewerken"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "rapport"
+#~ msgid "report"
+#~ msgstr "rapport"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "link maken"
+#~ msgid "create link"
+#~ msgstr "link maken"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "link"
+#~ msgid "link"
+#~ msgstr "link"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "toon op kalender"
+#~ msgid "show on calendar"
+#~ msgstr "toon op kalender"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "open inschrijving"
+#~ msgid "open registration"
+#~ msgstr "open inschrijving"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "toevoegen"
+#~ msgid "add"
+#~ msgstr "toevoegen"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Gebruik"
+#~ msgid "Use"
+#~ msgstr "Gebruik"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Zoek locatie"
+#~ msgid "Search Location"
+#~ msgstr "Zoek locatie"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Locatie verwijderen"
+#~ msgid "Delete Location"
+#~ msgstr "Locatie verwijderen"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Open kaart"
+#~ msgid "Open Mapping"
+#~ msgstr "Open kaart"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "wissen"
+#~ msgid "clear"
+#~ msgstr "wissen"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Registreer voor training"
+#~ msgid "Register for Training"
+#~ msgstr "Registreer voor training"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Doe mee met training"
+#~ msgid "Join Training"
+#~ msgstr "Doe mee met training"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Doe mee"
+#~ msgid "Join in"
+#~ msgstr "Doe mee"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Wissen"
+#~ msgid "Clear"
+#~ msgstr "Wissen"

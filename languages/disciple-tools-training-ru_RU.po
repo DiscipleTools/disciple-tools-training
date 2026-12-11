@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2023-01-12 07:13+0000\n"
 "Last-Translator: Dmitry <dmitry_cherednikov@wycliffe.ru>\n"
 "Language-Team: Russian <https://translate.disciple.tools/projects/disciple-"
@@ -21,8 +21,8 @@ msgid "Training Maps"
 msgstr "Карты тренинга"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Тренинги"
 
@@ -42,35 +42,35 @@ msgstr "Тренинг начался"
 msgid "Training Completed"
 msgstr "Тренинг завершен"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Тренинг"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Администратор тренингов"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Доступ администратора ко всем тренингам"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Множитель"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Администратор Disciple.Tools"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Администратор"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Теги"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -78,76 +78,76 @@ msgstr ""
 "Удобный способ группировки связанных элементов, который можно использовать "
 "для фильтрации записей"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Подписаться"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Отписаться"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Задачи"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Новый"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "В систему добавлен новый тренинг"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Предложенный"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr ""
 "Этот тренинг был предложен и находится в стадии первоначального обсуждения"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Запланировано"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Этот тренинг подтвержден и внесен в календарь."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "В процессе"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr ""
 "Этот тренинг подтвержден, внесен в календарь или активен в данный момент."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Завершено"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Этот тренинг успешно завершен"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Приостановлено"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -156,30 +156,30 @@ msgstr ""
 "Этот тренинг в настоящее время приостановлен. Он может быть запланирован в "
 "будущем."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Закрыто"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Этот тренинг больше не состоится."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Назначено"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "Выберите главного ответственного за отчетность по этому тренингу."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Тренер / Насадник церквей"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -190,59 +190,59 @@ msgstr ""
 "может быть назначен на тренинг, в то время как несколько человек могут быть "
 "тренерами / насадниками церквей этого тренинга."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Требуется обновление"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Ссылка на видео"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Ссылка на сервис видеочата"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Заметки"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Заметки о том, когда будут проводиться тренинги"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Время встреч"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Местоположения"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Общее местоположение, где находится этот контакт."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Адрес"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Родительский тренинг"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Тренинг, из которого возник этот тренинг."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Связанный тренинг"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -252,47 +252,47 @@ msgstr ""
 "может указывать на тренинги, которые сотрудничают, собираются объединиться, "
 "недавно разделились и т. д."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Дочерний тренинг"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Тренинг, который возник из этого тренинга."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Список участников"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Контакты, которые являются участниками этого тренинга."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Лидеры"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Группы людей"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Группы людей, представленные этим тренингом."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Группы"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Количество участников"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -305,50 +305,50 @@ msgstr ""
 "чтобы включить людей, которых нет в системе, но которые также являются "
 "участниками тренинга."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Количество лидеров"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Тренинг в качестве лидера"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Руководитель тренинга"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Тренинг в качестве участника"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Участник тренинга."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Другое"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Создать"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Выбрать"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Чтобы добавить новых участников, нажмите «Создать» или «Выбрать»."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Добавить участников из существующих контактов"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -357,137 +357,111 @@ msgstr ""
 "В поле «Список участников» введите имя существующего контакта, чтобы "
 "добавить его в этот тренинг."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Закрыть"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Удалено %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Добавлено %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Обновлено %1$s: {%2$s} до {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Назначено мне"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Все"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Фильтры по умолчанию"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Отчеты"
+#~ msgid "Reports"
+#~ msgstr "Отчеты"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Всего групп"
+#~ msgid "Total Groups"
+#~ msgstr "Всего групп"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Всего крещений"
+#~ msgid "Total Baptisms"
+#~ msgstr "Всего крещений"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Страны"
+#~ msgid "Countries"
+#~ msgstr "Страны"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Штаты"
+#~ msgid "States"
+#~ msgstr "Штаты"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Графства"
+#~ msgid "Counties"
+#~ msgstr "Графства"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Добавить"
+#~ msgid "Add"
+#~ msgstr "Добавить"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Волшебные ссылки"
+#~ msgid "Magic Links"
+#~ msgstr "Волшебные ссылки"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "копировать ссылку"
+#~ msgid "copy link"
+#~ msgstr "копировать ссылку"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "редактировать форму"
+#~ msgid "edit form"
+#~ msgstr "редактировать форму"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "отчет"
+#~ msgid "report"
+#~ msgstr "отчет"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "создать ссылку"
+#~ msgid "create link"
+#~ msgstr "создать ссылку"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "ссылка"
+#~ msgid "link"
+#~ msgstr "ссылка"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "показать в календаре"
+#~ msgid "show on calendar"
+#~ msgstr "показать в календаре"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "открытая регистрация"
+#~ msgid "open registration"
+#~ msgstr "открытая регистрация"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "добавить"
+#~ msgid "add"
+#~ msgstr "добавить"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Использовать"
+#~ msgid "Use"
+#~ msgstr "Использовать"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Искать местоположение"
+#~ msgid "Search Location"
+#~ msgstr "Искать местоположение"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Удалить местоположение"
+#~ msgid "Delete Location"
+#~ msgstr "Удалить местоположение"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Открыть карту"
+#~ msgid "Open Mapping"
+#~ msgstr "Открыть карту"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "очистить"
+#~ msgid "clear"
+#~ msgstr "очистить"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Зарегистрироваться на тренинг"
+#~ msgid "Register for Training"
+#~ msgstr "Зарегистрироваться на тренинг"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Присоединиться к тренингу"
+#~ msgid "Join Training"
+#~ msgstr "Присоединиться к тренингу"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Присоединиться"
+#~ msgid "Join in"
+#~ msgstr "Присоединиться"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Очистить"
+#~ msgid "Clear"
+#~ msgstr "Очистить"

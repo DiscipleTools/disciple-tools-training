@@ -3,7 +3,9 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
+"Language-Team: Indonesian <https://translate.disciple.tools/projects/"
+"disciple-tools/disciple-tools-training/id_ID/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,8 +17,8 @@ msgid "Training Maps"
 msgstr "Peta Pelatihan"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Pelatihan"
 
@@ -36,35 +38,35 @@ msgstr "Pelatihan Dimulai"
 msgid "Training Completed"
 msgstr "Pelatihan Selesai"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Pelatihan"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Admin Pelatihan"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Akses admin ke semua pelatihan"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Pengali"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools Admin"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Administrator"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Tag"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -72,74 +74,74 @@ msgstr ""
 "Cara yang berguna untuk mengelompokkan item terkait dan dapat digunakan "
 "untuk memfilter catatan"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Mengikuti"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Batal Ikuti"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Tugas"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Baru"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Pelatihan baru ditambahkan ke sistem"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Diusulkan"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "Pelatihan ini telah diusulkan dan sedang dalam percakapan awal"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Terjadwal"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Pelatihan ini dikonfirmasi, di kalender."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Sedang Berlangsung"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Pelatihan ini dikonfirmasi, di kalender, atau sedang aktif."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Selesai"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Pelatihan ini berhasil diselesaikan"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Dijeda"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -148,31 +150,31 @@ msgstr ""
 "Pelatihan ini sedang ditahan. Ini memiliki potensi untuk dijadwalkan di masa "
 "depan."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Ditutup"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Pelatihan ini tidak akan terjadi lagi."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Ditugaskan Kepada"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "Pilih orang utama yang bertanggung jawab untuk melaporkan pelatihan ini."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Pelatih Pelatihan / Penanam Gereja"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -183,59 +185,59 @@ msgstr ""
 "dapat ditugaskan untuk pelatihan sementara banyak orang dapat menjadi "
 "pelatih/penanam gereja untuk pelatihan ini."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Membutuhkan Pembaruan"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Tautan Video"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Tautan ke layanan obrolan video"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Catatan"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Catatan kapan pelatihan akan dilakukan"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Waktu Pertemuan"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Lokasi"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Lokasi umum tempat kontak ini berada."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Alamat"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Pelatihan Induk"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Pelatihan yang meluncurkan pelatihan ini."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Pelatihan Sejawat"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -244,47 +246,47 @@ msgstr ""
 "Pelatihan terkait yang bukan hubungan induk/anak. Ini mungkin menunjukkan "
 "pelatihan yang berkolaborasi, akan bergabung, baru-baru ini dipisahkan, dll."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Pelatihan Anak"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Pelatihan yang telah lahir dari pelatihan ini."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Daftar Anggota"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Kontak yang menjadi anggota pelatihan ini."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Pemimpin"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Kelompok Orang"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Kelompok orang yang diwakili oleh pelatihan ini."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Grup"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Jumlah Anggota"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -297,50 +299,50 @@ msgstr ""
 "ini secara manual untuk menyertakan orang-orang yang mungkin tidak ada dalam "
 "sistem tetapi juga anggota pelatihan."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Jumlah Pemimpin"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Pelatihan sebagai Pemimpin"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Pemimpin pelatihan"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Pelatihan sebagai Peserta"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Peserta pelatihan."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Lainnya"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Buat"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Pilih"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Untuk menambah anggota baru, klik 'Buat' atau 'Pilih'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Tambahkan anggota dari kontak yang ada"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -349,137 +351,111 @@ msgstr ""
 "Di bidang 'Daftar Anggota', ketikkan nama kontak yang ada untuk menambahkan "
 "mereka ke pelatihan ini."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Tutup"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Menghapus %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Menambahkan %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Memperbarui %1$s: {%2$s} menjadi {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Ditugaskan kepada saya"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Semua"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Filter Bawaan"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Laporan"
+#~ msgid "Reports"
+#~ msgstr "Laporan"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Total Grup"
+#~ msgid "Total Groups"
+#~ msgstr "Total Grup"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Total Baptisan"
+#~ msgid "Total Baptisms"
+#~ msgstr "Total Baptisan"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Negara"
+#~ msgid "Countries"
+#~ msgstr "Negara"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Provinsi"
+#~ msgid "States"
+#~ msgstr "Provinsi"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Kabupaten"
+#~ msgid "Counties"
+#~ msgstr "Kabupaten"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Tambah"
+#~ msgid "Add"
+#~ msgstr "Tambah"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Tautan Ajaib"
+#~ msgid "Magic Links"
+#~ msgstr "Tautan Ajaib"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "salin tautan"
+#~ msgid "copy link"
+#~ msgstr "salin tautan"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "edit formulir"
+#~ msgid "edit form"
+#~ msgstr "edit formulir"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "laporan"
+#~ msgid "report"
+#~ msgstr "laporan"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "buat tautan"
+#~ msgid "create link"
+#~ msgstr "buat tautan"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "tautan"
+#~ msgid "link"
+#~ msgstr "tautan"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "tampilkan di kalender"
+#~ msgid "show on calendar"
+#~ msgstr "tampilkan di kalender"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "pendaftaran terbuka"
+#~ msgid "open registration"
+#~ msgstr "pendaftaran terbuka"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "tambah"
+#~ msgid "add"
+#~ msgstr "tambah"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Gunakan"
+#~ msgid "Use"
+#~ msgstr "Gunakan"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Cari Lokasi"
+#~ msgid "Search Location"
+#~ msgstr "Cari Lokasi"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Hapus Lokasi"
+#~ msgid "Delete Location"
+#~ msgstr "Hapus Lokasi"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Buka Pemetaan"
+#~ msgid "Open Mapping"
+#~ msgstr "Buka Pemetaan"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "bersihkan"
+#~ msgid "clear"
+#~ msgstr "bersihkan"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Daftar untuk Pelatihan"
+#~ msgid "Register for Training"
+#~ msgstr "Daftar untuk Pelatihan"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Bergabung dengan Pelatihan"
+#~ msgid "Join Training"
+#~ msgstr "Bergabung dengan Pelatihan"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Bergabung"
+#~ msgid "Join in"
+#~ msgstr "Bergabung"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Bersihkan"
+#~ msgid "Clear"
+#~ msgstr "Bersihkan"

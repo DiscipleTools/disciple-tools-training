@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2024-09-14 07:59+0000\n"
 "Last-Translator: Zack Han <suburbanideal@gmail.com>\n"
 "Language-Team: Korean <https://translate.disciple.tools/projects/disciple-"
@@ -20,8 +20,8 @@ msgid "Training Maps"
 msgstr "교육지도"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "훈련"
 
@@ -41,35 +41,35 @@ msgstr "훈련 시작됨"
 msgid "Training Completed"
 msgstr "훈련 완료됨"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "훈련"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "훈련 관리자"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "모든 훈련에 대한 관리자 접근 권한"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "승수"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools 관리자"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "관리자"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "태그"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -77,104 +77,104 @@ msgstr ""
 "관련 항목을 그룹화하는 유용한 방법이며 기록을 필터링하는 데 사용할 수 있습니"
 "다"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "따르다"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "팔로우 취소"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "과제"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "새로운"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "시스템에 추가 된 새로운 교육"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "제안"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "이 교육은 제안되었으며 초기 대화 중입니다."
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "예정"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "이 교육은 달력에서 확인됩니다."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "진행 중"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "이 교육은 달력에 확인되었거나 현재 활성화되어 있습니다."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "완료"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "이 교육은 성공적으로 완료되었습니다."
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "일시 중지됨"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
 "the future."
 msgstr "이 연락처는 현재 보류 중입니다. 미래에 계획 될 가능성이 있습니다."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "종료됨"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "이 훈련은 더 이상 일어나지 않을 것입니다."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "할당"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "이 교육에 대한보고를 담당하는 주 담당자를 선택하십시오."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "훈련 코치 / 교회 개척자"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -184,59 +184,59 @@ msgstr ""
 "이 교육을 심거나지도하는 사람입니다. 한 사람 만 훈련에 배정 될 수 있으며 여"
 "러 사람이이 훈련의 코치 / 교회 개척자가 될 수 있습니다."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "업데이트 필요"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "비디오 링크"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "영상 채팅 서비스에 연결"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "메모"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "교육 실시시기에 대한 참고 사항"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "회의 시간"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "위치"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "이 연락처가있는 일반적인 위치입니다."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "주소"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "상위 훈련"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "이 교육을 시작한 교육입니다."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "동료 교육"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -245,47 +245,47 @@ msgstr ""
 "관계에서 부모 / 자녀가 아닌 관련 교육. 공동 작업, 병합 예정, 최근 분할 등의 "
 "교육을 나타낼 수 있습니다."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "하위 훈련"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "이 훈련에서 탄생 한 훈련."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "회원 목록"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "이 교육의 구성원 인 연락처입니다."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "지도자들"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "사람들 그룹"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "이 훈련으로 대표되는 사람들 훈련."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "그룹"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "회원 수"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -297,187 +297,161 @@ msgstr ""
 "로 업데이트됩니다. 시스템에 없지만 교육의 구성원이기도 한 포함 된 사람으로이 "
 "번호를 수동으로 변경합니다."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "리더 수"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "리더로서의 훈련"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "훈련의 리더"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "참가자 교육"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "교육 참가자."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "기타"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "생성"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "선택"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "새 회원을 추가하려면 '만들기'또는 '선택'을 클릭하십시오."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "기존 연락처에서 구성원 추가"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
 "to this training."
 msgstr "'멤버 목록'필드에 기존 연락처의 이름을 입력하여이 교육에 추가합니다."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "닫기"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "%1$s 삭제됨: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "%1$s 추가됨: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "%1$s 업데이트됨: {%2$s}에서 {%3$s}로"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "나에게 할당 됨"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "모두"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "기본 필터"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "보고서"
+#~ msgid "Reports"
+#~ msgstr "보고서"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "총 그룹"
+#~ msgid "Total Groups"
+#~ msgstr "총 그룹"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "총 세례"
+#~ msgid "Total Baptisms"
+#~ msgstr "총 세례"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "국가"
+#~ msgid "Countries"
+#~ msgstr "국가"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "주"
+#~ msgid "States"
+#~ msgstr "주"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "카운티"
+#~ msgid "Counties"
+#~ msgstr "카운티"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "추가"
+#~ msgid "Add"
+#~ msgstr "추가"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "매직 링크"
+#~ msgid "Magic Links"
+#~ msgstr "매직 링크"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "링크 복사"
+#~ msgid "copy link"
+#~ msgstr "링크 복사"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "양식 수정"
+#~ msgid "edit form"
+#~ msgstr "양식 수정"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "보고서"
+#~ msgid "report"
+#~ msgstr "보고서"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "링크 생성"
+#~ msgid "create link"
+#~ msgstr "링크 생성"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "링크"
+#~ msgid "link"
+#~ msgstr "링크"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "달력에 표시"
+#~ msgid "show on calendar"
+#~ msgstr "달력에 표시"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "공개 등록"
+#~ msgid "open registration"
+#~ msgstr "공개 등록"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "추가"
+#~ msgid "add"
+#~ msgstr "추가"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "사용"
+#~ msgid "Use"
+#~ msgstr "사용"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "위치 검색"
+#~ msgid "Search Location"
+#~ msgstr "위치 검색"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "위치 삭제"
+#~ msgid "Delete Location"
+#~ msgstr "위치 삭제"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "오픈 매핑"
+#~ msgid "Open Mapping"
+#~ msgstr "오픈 매핑"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "지우기"
+#~ msgid "clear"
+#~ msgstr "지우기"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "교육 등록"
+#~ msgid "Register for Training"
+#~ msgstr "교육 등록"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "교육 참여"
+#~ msgid "Join Training"
+#~ msgstr "교육 참여"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "참여"
+#~ msgid "Join in"
+#~ msgstr "참여"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "지우기"
+#~ msgid "Clear"
+#~ msgstr "지우기"
