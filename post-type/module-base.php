@@ -43,6 +43,7 @@ class DT_Training_Base extends DT_Module_Base {
         add_filter( 'dt_post_updated_custom_handled_meta', [ $this, 'dt_post_updated_custom_handled_meta' ], 10, 2 );
         add_filter( 'dt_post_update_fields', [ $this, 'dt_post_update_fields' ], 10, 4 );
         add_filter( 'dt_post_create_fields', [ $this, 'dt_post_create_fields' ], 10, 2 );
+        add_filter( 'dt_create_post_check_proceed', [ $this, 'dt_create_post_check_proceed' ], 10, 3 );
         add_action( 'dt_post_created', [ $this, 'dt_post_created' ], 10, 3 );
         add_action( 'dt_comment_created', [ $this, 'dt_comment_created' ], 10, 4 );
         add_action( 'post_connection_added', [ $this, 'post_connection_added' ], 10, 4 );
@@ -623,34 +624,69 @@ class DT_Training_Base extends DT_Module_Base {
             if ( isset( $fields['meeting_times'] ) ) {
 
                 // a meeting time row is stored under a meeting_times_<id> meta key: check every row before anything is written
-                foreach ( $fields['meeting_times'] ?? [] as $field ){
-                    if ( isset( $field['key'] ) && ( !is_string( $field['key'] ) || !preg_match( '/^meeting_times_[A-Za-z0-9_-]+\z/', $field['key'] ) ) ) {
-                        return new WP_Error( __FUNCTION__, 'malformed key on: meeting_times', [ 'status' => 400 ] );
-                    }
-                    // the value is read back through dt_format_date(), so it must be a timestamp or a parseable date string
-                    if ( isset( $field['value'] ) && !is_numeric( $field['value'] ) && ( !is_string( $field['value'] ) || strtotime( $field['value'] ) === false ) ) {
-                        return new WP_Error( __FUNCTION__, 'malformed value on: meeting_times', [ 'status' => 400 ] );
-                    }
+                $valid = self::validate_meeting_times( $fields['meeting_times'] );
+                if ( is_wp_error( $valid ) ){
+                    return $valid;
                 }
 
-                foreach ( $fields['meeting_times'] ?? [] as $field ){
-                    // update
-                    if ( isset( $field['key'], $field['value'] ) ) {
-                        update_post_meta( $post_id, $field['key'], $field['value'] );
-                    }
-                    // delete
-                    else if ( isset( $field['key'], $field['delete'] ) ) {
-                        delete_post_meta( $post_id, $field['key'] );
-                    }
-                    // new
-                    else if ( isset( $field['value'] ) ) {
-                        $new_meta_key = 'meeting_times_' . Disciple_tools_Posts::unique_hash();
-                        update_post_meta( $post_id, $new_meta_key, $field['value'] );
-                    }
-                }
+                self::save_meeting_times( $post_id, $fields['meeting_times'] );
             }
         }
         return $fields;
+    }
+
+    public function dt_create_post_check_proceed( $continue, $fields, $post_type ){
+        if ( 'trainings' === $post_type && isset( $fields['meeting_times'] ) ){
+            $valid = self::validate_meeting_times( $fields['meeting_times'] );
+            if ( is_wp_error( $valid ) ){
+                return $valid;
+            }
+        }
+        return $continue;
+    }
+
+    private static function validate_meeting_times( $rows ){
+        if ( !is_array( $rows ) ){
+            return new WP_Error( __FUNCTION__, 'malformed: meeting_times', [ 'status' => 400 ] );
+        }
+        foreach ( $rows as $field ){
+            if ( !is_array( $field ) ){
+                return new WP_Error( __FUNCTION__, 'malformed: meeting_times', [ 'status' => 400 ] );
+            }
+            if ( isset( $field['key'] ) && ( !is_string( $field['key'] ) || !preg_match( '/^meeting_times_[A-Za-z0-9_-]+\z/', $field['key'] ) ) ) {
+                return new WP_Error( __FUNCTION__, 'malformed key on: meeting_times', [ 'status' => 400 ] );
+            }
+            if ( isset( $field['value'] ) && !self::is_valid_meeting_time( $field['value'] ) ) {
+                return new WP_Error( __FUNCTION__, 'malformed value on: meeting_times', [ 'status' => 400 ] );
+            }
+        }
+        return true;
+    }
+
+    // meeting times are shown through dt_format_date(), which needs an integer timestamp in years 1-9999 or a parseable date string
+    private static function is_valid_meeting_time( $value ){
+        if ( is_int( $value ) || ( is_string( $value ) && preg_match( '/^-?\d{1,12}\z/', $value ) ) ){
+            return (int) $value >= -62135596800 && (int) $value <= 253402300799;
+        }
+        return is_string( $value ) && !is_numeric( $value ) && strtotime( $value ) !== false;
+    }
+
+    private static function save_meeting_times( $post_id, $rows ){
+        foreach ( $rows as $field ){
+            // update
+            if ( isset( $field['key'], $field['value'] ) ) {
+                update_post_meta( $post_id, $field['key'], $field['value'] );
+            }
+            // delete
+            else if ( isset( $field['key'], $field['delete'] ) ) {
+                delete_post_meta( $post_id, $field['key'] );
+            }
+            // new
+            else if ( isset( $field['value'] ) ) {
+                $new_meta_key = 'meeting_times_' . Disciple_tools_Posts::unique_hash();
+                update_post_meta( $post_id, $new_meta_key, $field['value'] );
+            }
+        }
     }
 
     public function dt_post_create_fields( $fields, $post_type ){
@@ -658,12 +694,17 @@ class DT_Training_Base extends DT_Module_Base {
             if ( !isset( $fields['status'] ) ) {
                 $fields['status'] = 'new';
             }
+            // meeting_times rows are saved under their own meta keys in dt_post_created
+            unset( $fields['meeting_times'] );
         }
         return $fields;
     }
 
     public function dt_post_created( $post_type, $post_id, $initial_fields ){
         if ( $post_type === 'trainings' ){
+            if ( isset( $initial_fields['meeting_times'] ) && is_array( $initial_fields['meeting_times'] ) ){
+                self::save_meeting_times( $post_id, $initial_fields['meeting_times'] );
+            }
             do_action( 'dt_training_created', $post_id, $initial_fields );
             $training = DT_Posts::get_post( 'trainings', $post_id, true, false );
             if ( isset( $training['assigned_to'] ) ) {
@@ -739,18 +780,22 @@ class DT_Training_Base extends DT_Module_Base {
 
     public function dt_adjust_post_custom_fields( $fields, $post_type ) {
         if ( $post_type === 'trainings' ){
+            $meeting_times = [];
             foreach ( $fields as $key => $value ){
                 if ( 'meeting_times' === substr( $key, 0, 13 ) ){
-                    if ( ! isset( $fields['meeting_times'] ) ) {
-                        $fields['meeting_times'] = [];
+                    // rows are stored under meeting_times_<id>; values dt_format_date() can't handle are skipped
+                    if ( 'meeting_times' !== $key && self::is_valid_meeting_time( $value ) ){
+                        $meeting_times[] = [
+                            'key' => $key,
+                            'timestamp' => is_numeric( $value ) ? $value : dt_format_date( $value, 'U' ),
+                            'formatted' => dt_format_date( $value, 'long' ),
+                        ];
                     }
-                    $fields['meeting_times'][] = [
-                        'key' => $key,
-                        'timestamp' => is_numeric( $value ) ? $value : dt_format_date( $value, 'U' ),
-                        'formatted' => dt_format_date( $value, 'long' ),
-                    ];
                     unset( $fields[$key] );
                 }
+            }
+            if ( !empty( $meeting_times ) ){
+                $fields['meeting_times'] = $meeting_times;
             }
         }
         return $fields;
@@ -979,6 +1024,9 @@ class DT_Training_Base extends DT_Module_Base {
             // phpcs:enable
             $meeting_times_by_post = [];
             foreach ( $meta_rows as $row ){
+                if ( !self::is_valid_meeting_time( $row['meta_value'] ) ){
+                    continue;
+                }
                 $meeting_times_by_post[ $row['post_id'] ][] = [
                     'key' => $row['meta_key'],
                     'timestamp' => is_numeric( $row['meta_value'] ) ? (int) $row['meta_value'] : dt_format_date( $row['meta_value'], 'U' ),
