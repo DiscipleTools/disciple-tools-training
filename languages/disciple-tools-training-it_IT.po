@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2026-01-20 10:04+0000\n"
 "Last-Translator: Kyle Koval <translator@disciple.tools>\n"
 "Language-Team: Italian <https://translate.disciple.tools/projects/disciple-"
@@ -20,8 +20,8 @@ msgid "Training Maps"
 msgstr "Mappe di Formazione"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Corsi di Formazione"
 
@@ -41,35 +41,35 @@ msgstr "Formazione Iniziata"
 msgid "Training Completed"
 msgstr "Formazione Completata"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Formazione"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Amministratore delle Formazioni"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Accesso come amministratore a tutte le formazioni"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Moltiplicatore"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools Admin"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Amministratore"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Tag"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -77,74 +77,74 @@ msgstr ""
 "Un modo utile di raggruppare voci correlate e può essere usato per filtrare "
 "i record"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Segui"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Non seguire più"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Compiti"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Nuovo"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Nuova formazione aggiunta al sistema"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Proposto"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "Questa formazione è stata proposta ed è nelle conversazioni iniziali"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Programmato"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Questa formazione è confermata, sul calendario."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "In corso"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Questa formazione è confermata, in calendario o attualmente attiva."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Completato"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Questa formazione è stata completata con successo"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "In pausa"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -153,32 +153,32 @@ msgstr ""
 "Questa formazione è attualmente in attesa. Ha il potenziale per essere "
 "programmata in futuro."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Chiuso"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Questa formazione non avverrà più."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Assegnato a"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "Seleziona la persona principale che è responsabile dei rapporti su questa "
 "formazione."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Istruttore di Formazione / Fondatore di Chiese"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -189,59 +189,59 @@ msgstr ""
 "persona può essere assegnata a una formazione mentre più persone possono "
 "essere istruttori / fondatori di chiese di questa formazione."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Richiede Aggiornamento"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Collegamento Video"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Collegamento al servizio di chat video"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Note"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Note su quando si svolgeranno le formazioni"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Orari delle Riunioni"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Posizioni"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "La posizione generale in cui si trova questo contatto."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Indirizzo"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Formazione Principale"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Una formazione che ha generato questa formazione."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Formazione Alla Pari"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -251,47 +251,47 @@ msgstr ""
 "Potrebbe indicare formazioni che collaborano, stanno per fondersi, si sono "
 "recentemente separate, ecc."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Formazione Derivata"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Una formazione che è nata da questa formazione."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Lista dei Membri"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "I contatti che sono membri di questa formazione."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "I Leader"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Etnie"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Le etnie rappresentate da questa formazione."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Gruppi"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Numero di Membri"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -304,50 +304,50 @@ msgstr ""
 "Modificare manualmente questo numero per includere le persone che potrebbero "
 "non essere nel sistema ma che sono anche membri della formazione."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Numero di Leader"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Formazione come Leader"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Leader di una formazione"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Formazione come Partecipante"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Partecipante a una formazione."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Altro"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Crea"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Seleziona"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Per aggiungere nuovi membri, clicca 'Crea' o 'Seleziona'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Aggiungi membri dai contatti esistenti"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -356,137 +356,111 @@ msgstr ""
 "Nel campo \"Lista dei Membri\", digita il nome di un contatto esistente per "
 "aggiungerlo a questa formazione."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Chiudi"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Rimosso %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Aggiunto %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Aggiornato %1$s: da {%2$s} a {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Assegnato a me"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Tutti"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Filtri Predefiniti"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Rapporti"
+#~ msgid "Reports"
+#~ msgstr "Rapporti"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Gruppi Totali"
+#~ msgid "Total Groups"
+#~ msgstr "Gruppi Totali"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Battesimi Totali"
+#~ msgid "Total Baptisms"
+#~ msgstr "Battesimi Totali"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Paesi"
+#~ msgid "Countries"
+#~ msgstr "Paesi"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Stati"
+#~ msgid "States"
+#~ msgstr "Stati"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Contee/Province"
+#~ msgid "Counties"
+#~ msgstr "Contee/Province"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Aggiungi"
+#~ msgid "Add"
+#~ msgstr "Aggiungi"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Link Magici"
+#~ msgid "Magic Links"
+#~ msgstr "Link Magici"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "copia link"
+#~ msgid "copy link"
+#~ msgstr "copia link"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "modifica modulo"
+#~ msgid "edit form"
+#~ msgstr "modifica modulo"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "rapporto"
+#~ msgid "report"
+#~ msgstr "rapporto"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "crea link"
+#~ msgid "create link"
+#~ msgstr "crea link"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "collegamento"
+#~ msgid "link"
+#~ msgstr "collegamento"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "mostra sul calendario"
+#~ msgid "show on calendar"
+#~ msgstr "mostra sul calendario"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "registrazione aperta"
+#~ msgid "open registration"
+#~ msgstr "registrazione aperta"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "aggiungi"
+#~ msgid "add"
+#~ msgstr "aggiungi"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Usa"
+#~ msgid "Use"
+#~ msgstr "Usa"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Cerca Località"
+#~ msgid "Search Location"
+#~ msgstr "Cerca Località"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Elimina Posizione"
+#~ msgid "Delete Location"
+#~ msgstr "Elimina Posizione"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Apri Mappatura"
+#~ msgid "Open Mapping"
+#~ msgstr "Apri Mappatura"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "cancella"
+#~ msgid "clear"
+#~ msgstr "cancella"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Registrati per la Formazione"
+#~ msgid "Register for Training"
+#~ msgstr "Registrati per la Formazione"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Partecipa alla Formazione"
+#~ msgid "Join Training"
+#~ msgstr "Partecipa alla Formazione"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Partecipa"
+#~ msgid "Join in"
+#~ msgstr "Partecipa"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Cancella"
+#~ msgid "Clear"
+#~ msgstr "Cancella"

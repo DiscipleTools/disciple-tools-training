@@ -3,7 +3,9 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
+"Language-Team: Urdu <https://translate.disciple.tools/projects/disciple-"
+"tools/disciple-tools-training/ur/>\n"
 "Language: ur\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,8 +17,8 @@ msgid "Training Maps"
 msgstr "تربیت کے نقشے"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "تربیت"
 
@@ -36,35 +38,35 @@ msgstr "تربیت شروع ہوئی"
 msgid "Training Completed"
 msgstr "تربیت مکمل ہوئی"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "تربیت"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "تربیت ایڈمن"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "تمام تربیت تک ایڈمن رسائی"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "ضرب"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "شاگرد۔ ٹولز ایڈمن"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "ایڈمنسٹریٹر"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "ٹیگز"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -72,105 +74,105 @@ msgstr ""
 "متعلقہ اشیاء کو گروپ کرنے کا ایک مفید طریقہ اور ریکارڈز کو فلٹر کرنے کے لیے "
 "استعمال کیا جا سکتا ہے"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "پیروی"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "فالو کریں"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "ٹاسک"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "نئی"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "اس نظام میں نئی تربیت شامل ہوگئی"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "مجوزہ"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "یہ تربیت تجویز کی گئی ہے اور ابتدائی گفتگو میں ہے"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "طے شدہ"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "اس تربیت کی تصدیق کیلنڈر پر کی جاتی ہے۔"
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "کام جاری ہے"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "اس تربیت کی تصدیق ، کیلنڈر پر ، یا فی الحال فعال ہے۔"
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "مکمل"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "یہ تربیت کامیابی کے ساتھ مکمل ہوئی ہے"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "رک گیا"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
 "the future."
 msgstr "فی الحال یہ رابطہ برقرار ہے۔ مستقبل میں اس کے شیڈول کا امکان ہے۔"
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "بند"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "یہ تربیت اب ہونے والی نہیں ہے۔"
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "مقرر کیا، مقرر کرنا"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "اس اہم شخص کو منتخب کریں جو اس تربیت کے بارے میں رپورٹنگ کا ذمہ دار ہے۔"
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "ٹریننگ کوچ / چرچ پلانٹر"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -181,59 +183,59 @@ msgstr ""
 "تربیت سونپی جاسکتی ہے جبکہ متعدد افراد اس تربیت کے کوچ / گرجا گھر کے آلہ کار "
 "ہوسکتے ہیں۔"
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "اپ ڈیٹ کی ضرورت ہے"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "ویڈیو لنک"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "ویڈیو چیٹ سروس سے لنک کریں"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "نوٹ"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "تربیت کب ہوگی اس پر نوٹس"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "میٹنگ ٹائمز"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "مقامات"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "عام مقام جہاں یہ رابطہ واقع ہے۔"
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "پتہ"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "والدین کی تربیت"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "ایک ایسی تربیت جس نے اس تربیت کا آغاز کیا۔"
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "ہم مرتبہ کی تربیت"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -243,47 +245,47 @@ msgstr ""
 "نشاندہی کرسکتی ہے جو باہم تعاون کریں ، انضمام ہونے والی ہیں ، حال ہی میں "
 "تقسیم ہونا وغیرہ"
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "بچوں کی تربیت"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "ایک تربیت جو اس تربیت سے پیدا ہوئی ہے۔"
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "ممبر کی فہرست"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "رابطے جو اس تربیت کے ممبر ہیں۔"
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "قائدین"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "لوگوں کے گروپ"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "لوگوں کی تربیت جس کی نمائندگی اس تربیت سے کی جاتی ہے۔"
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "گروہ"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "ممبر گنتی"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -295,50 +297,50 @@ msgstr ""
 "گے تو یہ خود بخود اپ ڈیٹ ہوجائے گی۔ اس نمبر کو دستی طور پر ان لوگوں میں شامل "
 "کریں جو شاید سسٹم میں نہ ہوں بلکہ وہ تربیت کے ممبر بھی ہوں۔"
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "قائد شمار"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "قائد کی حیثیت سے تربیت"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "ایک تربیت کا قائد"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "بطور شریک تربیت"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "ایک تربیت میں شریک۔"
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "دیگر"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "بنانا"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "منتخب کریں"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "نئے ممبروں کو شامل کرنے کے لئے ، 'تخلیق' یا 'منتخب کریں' پر کلک کریں۔"
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "موجودہ رابطوں سے ممبران کو شامل کریں"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -347,137 +349,111 @@ msgstr ""
 "'ممبر لسٹ' فیلڈ میں ، کسی موجودہ رابطے کا نام ان کی تربیت میں شامل کرنے کے ل "
 "type ٹائپ کریں۔"
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "بند کریں"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "ہٹا دیا گیا %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "%1$s: {%2$s} شامل کیا گیا"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "%1$s: {%2$s} کو {%3$s} میں اپ ڈیٹ کیا گیا"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "مجھے تفویض کیا"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "سب"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "ڈیفالٹ فلٹرز"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "رپورٹیں"
+#~ msgid "Reports"
+#~ msgstr "رپورٹیں"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "کل گروپس"
+#~ msgid "Total Groups"
+#~ msgstr "کل گروپس"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "کل بپتسمہ"
+#~ msgid "Total Baptisms"
+#~ msgstr "کل بپتسمہ"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "ممالک"
+#~ msgid "Countries"
+#~ msgstr "ممالک"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "ریاستیں"
+#~ msgid "States"
+#~ msgstr "ریاستیں"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "کاؤنٹیوں"
+#~ msgid "Counties"
+#~ msgstr "کاؤنٹیوں"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "شامل کریں"
+#~ msgid "Add"
+#~ msgstr "شامل کریں"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "جادوئی لنکس"
+#~ msgid "Magic Links"
+#~ msgstr "جادوئی لنکس"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "کاپی لنک"
+#~ msgid "copy link"
+#~ msgstr "کاپی لنک"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "فارم میں ترمیم کریں"
+#~ msgid "edit form"
+#~ msgstr "فارم میں ترمیم کریں"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "رپورٹ"
+#~ msgid "report"
+#~ msgstr "رپورٹ"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "لنک بنائیں"
+#~ msgid "create link"
+#~ msgstr "لنک بنائیں"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "لنک"
+#~ msgid "link"
+#~ msgstr "لنک"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "کیلنڈر پر دکھائیں"
+#~ msgid "show on calendar"
+#~ msgstr "کیلنڈر پر دکھائیں"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "کھلی رجسٹریشن "
+#~ msgid "open registration"
+#~ msgstr "کھلی رجسٹریشن "
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "شامل کریں"
+#~ msgid "add"
+#~ msgstr "شامل کریں"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "استعمال کریں"
+#~ msgid "Use"
+#~ msgstr "استعمال کریں"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "تلاش مقام"
+#~ msgid "Search Location"
+#~ msgstr "تلاش مقام"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "مقام کو حذف کریں"
+#~ msgid "Delete Location"
+#~ msgstr "مقام کو حذف کریں"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "اوپن میپنگ"
+#~ msgid "Open Mapping"
+#~ msgstr "اوپن میپنگ"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "صاف"
+#~ msgid "clear"
+#~ msgstr "صاف"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "تربیت کے لئے رجسٹر ہوں"
+#~ msgid "Register for Training"
+#~ msgstr "تربیت کے لئے رجسٹر ہوں"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "ٹریننگ میں شامل ہوں"
+#~ msgid "Join Training"
+#~ msgstr "ٹریننگ میں شامل ہوں"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "میں شامل ہوں"
+#~ msgid "Join in"
+#~ msgstr "میں شامل ہوں"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "صاف"
+#~ msgid "Clear"
+#~ msgstr "صاف"

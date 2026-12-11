@@ -3,7 +3,9 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
+"Language-Team: Yoruba <https://translate.disciple.tools/projects/disciple-"
+"tools/disciple-tools-training/yo/>\n"
 "Language: yo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,8 +17,8 @@ msgid "Training Maps"
 msgstr "Awọn Maapu Ikẹkọ"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Awọn ikẹkọ"
 
@@ -36,35 +38,35 @@ msgstr "Ikẹkọ Ti Bẹrẹ"
 msgid "Training Completed"
 msgstr "Ikẹkọ Ti Pari"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Idanileko"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Alakoso Awọn Ikẹkọ"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Iwọle alakoso si gbogbo awọn ikẹkọ"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Onilọpọ"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Ọmọ-ẹhin.Tools Admin"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Alakoso"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Awọn afi"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -72,74 +74,74 @@ msgstr ""
 "Ọna ti o wulo lati ṣe akojọpọ awọn ohun ti o jọmọ ati pe a le lo lati ṣe "
 "àyọkà awọn igbasilẹ"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Tẹle"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Un-Tẹle"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Awọn iṣẹ-ṣiṣe"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Tuntun"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Ikẹkọ tuntun ti a fi kun si eto naa"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Ti dabaa"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "A ti dabaa ikẹkọ yii o si wa ni awọn ibaraẹnisọrọ akọkọ"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Ti ṣe eto"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Yi ikẹkọ ti wa ni timo, lori kalẹnda."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Ni Ilọsiwaju"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Ikẹkọ yii jẹrisi, lori kalẹnda, tabi lọwọlọwọ lọwọlọwọ."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Pari"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Ikẹkọ yii ti pari ni ifijišẹ"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Da duro"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -147,30 +149,30 @@ msgid ""
 msgstr ""
 "Olubasọrọ yii wa ni idaduro lọwọlọwọ. O ni agbara ti ṣiṣe eto ni ọjọ iwaju."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Ni pipade"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Ikẹkọ yii ko ni ṣẹlẹ mọ."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Sọtọ Lati"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "Yan eniyan akọkọ ti o ni ẹri fun ijabọ lori ikẹkọ yii."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Olukọni Ikẹkọ / Igbimọ Ile ijọsin"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -181,59 +183,59 @@ msgstr ""
 "fi si ikẹkọ kan lakoko ti ọpọlọpọ eniyan le jẹ awọn olukọni / awọn oluka ile "
 "ijọsin ti ikẹkọ yii."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Nilo imudojuiwọn"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Video ọna asopọ"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Ọna asopọ si iṣẹ iwiregbe fidio"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Awọn akọsilẹ"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Awọn akọsilẹ lori nigbati awọn ikẹkọ yoo ṣẹlẹ"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Awọn akoko Ipade"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Awọn ipo"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Ipo gbogbogbo nibiti olubasoro yii wa."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Adirẹsi"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Ikẹkọ Obi"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Ikẹkọ kan ti o ṣe ifilọlẹ ikẹkọ yii."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Ikẹkọ Ẹlẹgbẹ"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -242,47 +244,47 @@ msgstr ""
 "Ikẹkọ ti o jọmọ ti kii ṣe obi / ọmọ ni ibatan. O le tọka awọn ikẹkọ ti o ṣe "
 "ifowosowopo, ti fẹrẹ dapọ, pin laipẹ, ati bẹbẹ lọ."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Ikẹkọ Ọmọ"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Ikẹkọ kan ti a ti bi kuro ninu ikẹkọ yii."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Akojọ omo egbe"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Awọn olubasọrọ ti o jẹ ọmọ ẹgbẹ ti ikẹkọ yii."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Olori"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Awọn ẹgbẹ Awọn eniyan"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Awọn ikẹkọ eniyan ti o jẹ aṣoju nipasẹ ikẹkọ yii."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Awọn ẹgbẹ"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Ẹgbẹ Ka"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -295,50 +297,50 @@ msgstr ""
 "pẹlu ọwọ si awọn eniyan to wa ti o le ma wa ninu eto ṣugbọn tun jẹ ọmọ ẹgbẹ "
 "ti ikẹkọ."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Alakoso ka"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Ikẹkọ bi Alakoso"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Olori ti ikẹkọ kan"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Ikẹkọ bi Olukopa"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Olukopa ninu ikẹkọ kan."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Omiiran"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Ṣẹda"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Yan"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Lati ṣafikun awọn ọmọ ẹgbẹ tuntun, tẹ lori 'Ṣẹda' tabi 'Yan'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Ṣafikun awọn ọmọ ẹgbẹ lati awọn olubasọrọ to wa tẹlẹ"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -347,137 +349,111 @@ msgstr ""
 "Ni aaye 'Akojọ Ọmọ ẹgbẹ', tẹ orukọ ti olubasoro ti o wa tẹlẹ lati ṣafikun "
 "wọn si ikẹkọ yii."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Pade"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Ti yọ %1$s kuro: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Ṣafikun %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Imudojuiwọn %1$s: {%2$s} si {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Sọtọ si mi"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Gbogbo"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Awọn Àyọkà Aiyipada"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Awọn iroyin"
+#~ msgid "Reports"
+#~ msgstr "Awọn iroyin"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Lapapọ Awọn ẹgbẹ"
+#~ msgid "Total Groups"
+#~ msgstr "Lapapọ Awọn ẹgbẹ"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Awọn Baptismu Lapapọ"
+#~ msgid "Total Baptisms"
+#~ msgstr "Awọn Baptismu Lapapọ"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Awọn orilẹ-ede"
+#~ msgid "Countries"
+#~ msgstr "Awọn orilẹ-ede"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Awọn ipinlẹ"
+#~ msgid "States"
+#~ msgstr "Awọn ipinlẹ"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Awọn agbegbe"
+#~ msgid "Counties"
+#~ msgstr "Awọn agbegbe"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Fikun-un"
+#~ msgid "Add"
+#~ msgstr "Fikun-un"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Awọn Ọna Asopọ Idan"
+#~ msgid "Magic Links"
+#~ msgstr "Awọn Ọna Asopọ Idan"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "ẹda ọna asopọ"
+#~ msgid "copy link"
+#~ msgstr "ẹda ọna asopọ"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "satunkọ fọọmu"
+#~ msgid "edit form"
+#~ msgstr "satunkọ fọọmu"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "iroyin"
+#~ msgid "report"
+#~ msgstr "iroyin"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "ṣẹda ọna asopọ"
+#~ msgid "create link"
+#~ msgstr "ṣẹda ọna asopọ"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "ọna asopọ"
+#~ msgid "link"
+#~ msgstr "ọna asopọ"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "fihan lori kalẹnda"
+#~ msgid "show on calendar"
+#~ msgstr "fihan lori kalẹnda"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "ìmọ registration "
+#~ msgid "open registration"
+#~ msgstr "ìmọ registration "
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "fikun"
+#~ msgid "add"
+#~ msgstr "fikun"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Lo"
+#~ msgid "Use"
+#~ msgstr "Lo"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Wa Ipo"
+#~ msgid "Search Location"
+#~ msgstr "Wa Ipo"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Paarẹ Ipo"
+#~ msgid "Delete Location"
+#~ msgstr "Paarẹ Ipo"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Ṣii aworan agbaye"
+#~ msgid "Open Mapping"
+#~ msgstr "Ṣii aworan agbaye"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "ko o"
+#~ msgid "clear"
+#~ msgstr "ko o"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Forukọsilẹ fun Ikẹkọ"
+#~ msgid "Register for Training"
+#~ msgstr "Forukọsilẹ fun Ikẹkọ"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Darapọ mọ Ikẹkọ"
+#~ msgid "Join Training"
+#~ msgstr "Darapọ mọ Ikẹkọ"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Darapo mo"
+#~ msgid "Join in"
+#~ msgstr "Darapo mo"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Mu kuro"
+#~ msgid "Clear"
+#~ msgstr "Mu kuro"

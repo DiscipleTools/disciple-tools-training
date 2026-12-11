@@ -5,10 +5,11 @@ msgstr ""
 "Project-Id-Version: Disciple.Tools - Training 2.6.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2026-01-15 12:00+0000\n"
 "Last-Translator: Automatically generated\n"
-"Language-Team: Hungarian\n"
+"Language-Team: Hungarian <https://translate.disciple.tools/projects/disciple-"
+"tools/disciple-tools-training/hu_HU/>\n"
 "Language: hu_HU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,8 +22,8 @@ msgid "Training Maps"
 msgstr "Képzési térképek"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Képzések"
 
@@ -42,35 +43,35 @@ msgstr "Képzés elindult"
 msgid "Training Completed"
 msgstr "Képzés befejezve"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Képzés"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Képzések adminisztrátor"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Adminisztrátori hozzáférés az összes képzéshez"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Szorzó"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools adminisztrátor"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Adminisztrátor"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Címkék"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -78,74 +79,74 @@ msgstr ""
 "Hasznos módszer a kapcsolódó elemek csoportosítására, és a rekordok "
 "szűrésére használható"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Követés"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Követés megszüntetése"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Feladatok"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Új"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Új képzés hozzáadva a rendszerhez"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Javasolt"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "Ez a képzés javaslat alatt áll és az előzetes egyeztetések folynak"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Ütemezett"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Ez a képzés megerősített, a naptárban szerepel."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Folyamatban"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Ez a képzés megerősített, a naptárban szerepel, vagy jelenleg aktív."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Befejezett"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Ez a képzés sikeresen befejeződött"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Szüneteltetve"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -153,31 +154,31 @@ msgid ""
 msgstr ""
 "Ez a képzés jelenleg szünetel. Lehetséges, hogy a jövőben ütemezésre kerül."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Lezárt"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Ez a képzés már nem fog megtörténni."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Felelős"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "Válassza ki a fő személyt, aki felelős ennek a képzésnek a jelentéséért."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Képzési coach / Gyülekezetplántáló"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -188,59 +189,59 @@ msgstr ""
 "egy személy rendelhető egy képzéshez felelősként, míg több személy lehet "
 "ennek a képzésnek a coachja / gyülekezetplántálója."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Frissítés szükséges"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Videó link"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Link a videochat szolgáltatáshoz"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Jegyzetek"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Jegyzetek arról, hogy mikor lesznek a képzések"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Találkozó időpontok"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Helyszínek"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Az általános helyszín, ahol ez a kapcsolat található."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Cím"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Szülő képzés"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Egy képzés, amely elindította ezt a képzést."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Társképzés"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -249,47 +250,47 @@ msgstr ""
 "Egy kapcsolódó képzés, amely nem szülő/gyermek kapcsolatban áll. Ez jelölhet "
 "együttműködő képzéseket, amelyek egyesülni fognak, nemrég szétváltak stb."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Gyermek képzés"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Egy képzés, amely ebből a képzésből született."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Taglista"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "A kapcsolatok, akik ennek a képzésnek a tagjai."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Vezetők"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Népcsoportok"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "A képzés által képviselt népcsoportok."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Csoportok"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Tagok száma"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -302,51 +303,51 @@ msgstr ""
 "ha olyan személyeket szeretne beleszámolni, akik nem szerepelnek a "
 "rendszerben, de szintén tagjai a képzésnek."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Vezetők száma"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Képzés vezetőként"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Egy képzés vezetője"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Képzés résztvevőként"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Egy képzés résztvevője."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Egyéb"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Létrehozás"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Kiválasztás"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr ""
 "Új tagok hozzáadásához kattintson a 'Létrehozás' vagy 'Kiválasztás' gombra."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Tagok hozzáadása meglévő kapcsolatokból"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -355,137 +356,111 @@ msgstr ""
 "A 'Taglista' mezőben írja be egy meglévő kapcsolat nevét, hogy hozzáadja őt "
 "ehhez a képzéshez."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Bezárás"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Eltávolítva %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Hozzáadva %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Frissítve %1$s: {%2$s} erre: {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Hozzám rendelve"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Összes"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Alapértelmezett szűrők"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Jelentések"
+#~ msgid "Reports"
+#~ msgstr "Jelentések"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Összes csoport"
+#~ msgid "Total Groups"
+#~ msgstr "Összes csoport"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Összes keresztelés"
+#~ msgid "Total Baptisms"
+#~ msgstr "Összes keresztelés"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Országok"
+#~ msgid "Countries"
+#~ msgstr "Országok"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Államok"
+#~ msgid "States"
+#~ msgstr "Államok"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Megyék"
+#~ msgid "Counties"
+#~ msgstr "Megyék"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Hozzáadás"
+#~ msgid "Add"
+#~ msgstr "Hozzáadás"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Mágikus linkek"
+#~ msgid "Magic Links"
+#~ msgstr "Mágikus linkek"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "link másolása"
+#~ msgid "copy link"
+#~ msgstr "link másolása"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "űrlap szerkesztése"
+#~ msgid "edit form"
+#~ msgstr "űrlap szerkesztése"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "jelentés"
+#~ msgid "report"
+#~ msgstr "jelentés"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "link létrehozása"
+#~ msgid "create link"
+#~ msgstr "link létrehozása"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "link"
+#~ msgid "link"
+#~ msgstr "link"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "megjelenítés a naptárban"
+#~ msgid "show on calendar"
+#~ msgstr "megjelenítés a naptárban"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "nyílt regisztráció"
+#~ msgid "open registration"
+#~ msgstr "nyílt regisztráció"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "hozzáadás"
+#~ msgid "add"
+#~ msgstr "hozzáadás"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Használat"
+#~ msgid "Use"
+#~ msgstr "Használat"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Helyszín keresése"
+#~ msgid "Search Location"
+#~ msgstr "Helyszín keresése"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Helyszín törlése"
+#~ msgid "Delete Location"
+#~ msgstr "Helyszín törlése"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Térkép megnyitása"
+#~ msgid "Open Mapping"
+#~ msgstr "Térkép megnyitása"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "törlés"
+#~ msgid "clear"
+#~ msgstr "törlés"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Regisztráció a képzésre"
+#~ msgid "Register for Training"
+#~ msgstr "Regisztráció a képzésre"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Csatlakozás a képzéshez"
+#~ msgid "Join Training"
+#~ msgstr "Csatlakozás a képzéshez"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Csatlakozás"
+#~ msgid "Join in"
+#~ msgstr "Csatlakozás"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Törlés"
+#~ msgid "Clear"
+#~ msgstr "Törlés"

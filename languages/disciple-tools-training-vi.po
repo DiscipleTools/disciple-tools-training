@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2024-07-20 03:59+0000\n"
 "Last-Translator: Charlie Ritchie <ritchiecharlie@gmail.com>\n"
 "Language-Team: Vietnamese <https://translate.disciple.tools/projects/"
@@ -20,8 +20,8 @@ msgid "Training Maps"
 msgstr "Bản đồ đào tạo"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Các khoá Đào tạo"
 
@@ -41,35 +41,35 @@ msgstr "Đào tạo đã bắt đầu"
 msgid "Training Completed"
 msgstr "Đào tạo đã hoàn thành"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Đào tạo"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Quản trị viên Đào tạo"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Quản trị viên truy cập tất cả các khoá đào tạo"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Hệ số nhân"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Quản trị viên công cụ"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Quản trị viên"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Thẻ"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -77,105 +77,105 @@ msgstr ""
 "Một cách hữu ích để nhóm các mục liên quan và có thể sử dụng để lọc các bản "
 "ghi"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Theo"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Bỏ theo dõi"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Nhiệm vụ"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Mới"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Đào tạo mới được thêm vào hệ thống"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Đề xuất"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr ""
 "Khóa đào tạo này đã được đề xuất và đang trong các cuộc trò chuyện ban đầu"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Lên kế hoạch"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Việc đào tạo này đã được xác nhận, trên lịch."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Trong tiến trình"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Khóa đào tạo này đã được xác nhận, trên lịch hoặc hiện đang hoạt động."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Hoàn thành"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Khóa đào tạo này đã kết thúc thành công"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Tạm dừng"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
 "the future."
 msgstr "Liên hệ này hiện đang bị giữ. Nó có thể được lên lịch trong tương lai."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Đã đóng"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Khoá đào tạo này sẽ không diễn ra nữa."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Phân công cho"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "Chọn người chịu trách nhiệm báo cáo chính về khóa đào tạo này."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Huấn luyện viên / Người lập Hội thánh"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -186,59 +186,59 @@ msgstr ""
 "có thể được chỉ định cho một khóa đào tạo trong khi nhiều người có thể là "
 "huấn luyện viên / người thành lập Hội thánh của khóa đào tạo này."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Yêu cầu cập nhật"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Liên kết video"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Liên kết đến dịch vụ trò chuyện video"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Ghi chú"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Lưu ý về thời điểm các khóa đào tạo sẽ diễn ra"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Thời gian họp"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Địa điểm"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Vị trí nơi liên hệ này được đặt."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Địa chỉ"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Đào tạo dành cho phụ huynh"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Một khóa đào tạo đã khởi động khóa đào tạo này."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Đào tạo ngang hàng"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -248,47 +248,47 @@ msgstr ""
 "Nó có thể cho biết các khóa đào tạo cộng tác, sắp hợp nhất, chia tách gần "
 "đây, v.v."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Đào tạo trẻ em"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Một khóa đào tạo đã được khai sinh từ khóa đào tạo này."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Danh sách thành viên"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Những người liên hệ là thành viên của khóa đào tạo này."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Lãnh đạo"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Nhóm người"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Đào tạo người đại diện bởi khóa đào tạo này."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Các nhóm"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Số lượng thành viên"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -301,50 +301,50 @@ msgstr ""
 "đổi số này theo cách thủ công cho những người không có trong hệ thống nhưng "
 "cũng là thành viên của khóa đào tạo."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Số Đội trưởng"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Đào tạo như một nhà lãnh đạo"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Trưởng khoá đào tạo"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Đào tạo với tư cách là người tham gia"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Người tham gia một khóa đào tạo."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Khác"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Tạo"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Chọn"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Để thêm thành viên mới, nhấp vào 'Tạo' hoặc 'Chọn'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Thêm thành viên từ các liên hệ hiện có"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -353,137 +353,111 @@ msgstr ""
 "Trong trường 'Danh sách Thành viên', hãy nhập tên của một liên hệ hiện có để "
 "thêm họ vào khóa đào tạo này."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Đóng"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "Đã gỡ bỏ %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "Đã thêm %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "Đã cập nhật %1$s: {%2$s} thành {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Phân công cho tôi"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Tất cả"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Bộ lọc mặc định"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Báo cáo"
+#~ msgid "Reports"
+#~ msgstr "Báo cáo"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Tổng số nhóm"
+#~ msgid "Total Groups"
+#~ msgstr "Tổng số nhóm"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Tổng số phép báp-têm"
+#~ msgid "Total Baptisms"
+#~ msgstr "Tổng số phép báp-têm"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Quốc gia"
+#~ msgid "Countries"
+#~ msgstr "Quốc gia"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Tỉnh"
+#~ msgid "States"
+#~ msgstr "Tỉnh"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Huyện"
+#~ msgid "Counties"
+#~ msgstr "Huyện"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Thêm"
+#~ msgid "Add"
+#~ msgstr "Thêm"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Gửi Liên kết nhanh"
+#~ msgid "Magic Links"
+#~ msgstr "Gửi Liên kết nhanh"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "Sao chép đường dẫn"
+#~ msgid "copy link"
+#~ msgstr "Sao chép đường dẫn"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "chỉnh sửa biểu mẫu"
+#~ msgid "edit form"
+#~ msgstr "chỉnh sửa biểu mẫu"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "báo cáo"
+#~ msgid "report"
+#~ msgstr "báo cáo"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "tạo liên kết"
+#~ msgid "create link"
+#~ msgstr "tạo liên kết"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "liên kết"
+#~ msgid "link"
+#~ msgstr "liên kết"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "hiển thị trên lịch"
+#~ msgid "show on calendar"
+#~ msgstr "hiển thị trên lịch"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "mở đăng ký"
+#~ msgid "open registration"
+#~ msgstr "mở đăng ký"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "thêm vào"
+#~ msgid "add"
+#~ msgstr "thêm vào"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Sử dụng"
+#~ msgid "Use"
+#~ msgstr "Sử dụng"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Tìm kiếm vị trí"
+#~ msgid "Search Location"
+#~ msgstr "Tìm kiếm vị trí"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Xóa vị trí"
+#~ msgid "Delete Location"
+#~ msgstr "Xóa vị trí"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Mở bản đồ"
+#~ msgid "Open Mapping"
+#~ msgstr "Mở bản đồ"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "Xoá"
+#~ msgid "clear"
+#~ msgstr "Xoá"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Đăng ký đào tạo"
+#~ msgid "Register for Training"
+#~ msgstr "Đăng ký đào tạo"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Tham gia đào tạo"
+#~ msgid "Join Training"
+#~ msgstr "Tham gia đào tạo"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Tham gia vào"
+#~ msgid "Join in"
+#~ msgstr "Tham gia vào"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Xoá"
+#~ msgid "Clear"
+#~ msgstr "Xoá"

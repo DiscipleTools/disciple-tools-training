@@ -3,7 +3,9 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
+"Language-Team: Hausa <https://translate.disciple.tools/projects/disciple-"
+"tools/disciple-tools-training/ha/>\n"
 "Language: ha\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15,8 +17,8 @@ msgid "Training Maps"
 msgstr "Taswirar Horarwa"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Horarwa"
 
@@ -36,35 +38,35 @@ msgstr "An Fara Horo"
 msgid "Training Completed"
 msgstr "An Kammala Horo"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Horarwa"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Mai Gudanar da Horarwa"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Damar shiga duk horarwa ta mai gudanarwa"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Mai ninkawa"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Almajiri.Tools Admin"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Mai gudanarwa"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Alamu"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -72,74 +74,74 @@ msgstr ""
 "Hanya mai amfani don haɗa abubuwa masu alaƙa kuma ana iya amfani da shi don "
 "tace bayanai"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Bi"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Daina Bi"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Ayyuka"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Sabo"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Sabon horo da aka ƙara wa tsarin"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "An gabatar"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "An gabatar da wannan horon kuma yana cikin tattaunawar farko"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "An Tsara"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "An tabbatar da wannan horon, a kalanda."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Ana Ci Gaba"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Wannan horo ya tabbata, a kalanda, ko a halin yanzu yana aiki."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Kammala"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "An kammala wannan horo cikin nasara"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Dakata"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
@@ -148,31 +150,31 @@ msgstr ""
 "Wannan lambar sadarwa a halin yanzu tana riƙe. Yana da damar yin tsarawa a "
 "gaba."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "An rufe"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Wannan horon ba zai sake faruwa ba."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Sanyawa Zuwa"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr ""
 "Zaɓi babban mutumin da ke da alhakin bayar da rahoto game da wannan horon."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Kocin Horo / Mai Dasa Coci"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -183,59 +185,59 @@ msgstr ""
 "za a iya sanya wa horo yayin da mutane da yawa za su iya zama masu koyarwa / "
 "masu dasa cocin wannan horon."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Yana Buƙatar Sabuntawa"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Hanyar Bidiyo"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Haɗa zuwa sabis na tattaunawar bidiyo"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Bayanan kula"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Bayanan kula lokacin da horon zai faru"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Lokacin Saduwa"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Wurare"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Babban wurin da wannan lambar sadarwa take."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Adireshin"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Horon Iyaye"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Horon da ya ƙaddamar da wannan horon."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Horon Takwarorin"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -245,47 +247,47 @@ msgstr ""
 "nuna horon da ke haɗin gwiwa, yana gab da haɗuwa, kwanan nan ya rabu, da dai "
 "sauransu."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Horon Yara"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Horon da aka samu daga wannan horon."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Jerin Membobi"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Lambobin da suke membobin wannan horon."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Shugabanni"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Ƙungiyoyin Mutane"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Horon mutane da wannan horon ya wakilta."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Ƙungiyoyi"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Adadin Membobi"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -297,50 +299,50 @@ msgstr ""
 "ko cire sabbin membobin a cikin jerin membobin. Canja wannan lambar da hannu "
 "don haɗa mutane waɗanda ƙila basa cikin tsarin amma su ma membobin horon ne."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Adadin Shugabanni"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Horo a Matsayin Shugaba"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Jagoran horo"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Horo a Matsayin Mahalarci"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Mai shiga cikin horo."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Sauran"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Ƙirƙira"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Zaɓi"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Don ƙara sabbin membobi, danna 'Ƙirƙira' ko 'Zaɓi'."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Ƙara membobi daga lambobin da ke yanzu"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -349,137 +351,111 @@ msgstr ""
 "A cikin 'Jerin Membobi', rubuta sunan lambar da ta kasance don ƙara su zuwa "
 "wannan horon."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Rufe"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "An cire %1$s: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "An ƙara %1$s: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "An sabunta %1$s: {%2$s} zuwa {%3$s}"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Sanya ni"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Duk"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Tacewa ta Asali"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Rahotanni"
+#~ msgid "Reports"
+#~ msgstr "Rahotanni"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Jimlar Ƙungiyoyi"
+#~ msgid "Total Groups"
+#~ msgstr "Jimlar Ƙungiyoyi"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Jimlar Baftisma"
+#~ msgid "Total Baptisms"
+#~ msgstr "Jimlar Baftisma"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Ƙasashe"
+#~ msgid "Countries"
+#~ msgstr "Ƙasashe"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Jihohi"
+#~ msgid "States"
+#~ msgstr "Jihohi"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "Ƙananan Hukumomi"
+#~ msgid "Counties"
+#~ msgstr "Ƙananan Hukumomi"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Ƙara"
+#~ msgid "Add"
+#~ msgstr "Ƙara"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Hanyoyin Sihiri"
+#~ msgid "Magic Links"
+#~ msgstr "Hanyoyin Sihiri"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "kwafin hanyar haɗi"
+#~ msgid "copy link"
+#~ msgstr "kwafin hanyar haɗi"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "gyara fom"
+#~ msgid "edit form"
+#~ msgstr "gyara fom"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "rahoto"
+#~ msgid "report"
+#~ msgstr "rahoto"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "ƙirƙirar hanyar haɗi"
+#~ msgid "create link"
+#~ msgstr "ƙirƙirar hanyar haɗi"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "hanyar haɗi"
+#~ msgid "link"
+#~ msgstr "hanyar haɗi"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "nuna a kalanda"
+#~ msgid "show on calendar"
+#~ msgstr "nuna a kalanda"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "buɗe rajista"
+#~ msgid "open registration"
+#~ msgstr "buɗe rajista"
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "ƙara"
+#~ msgid "add"
+#~ msgstr "ƙara"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Yi amfani da"
+#~ msgid "Use"
+#~ msgstr "Yi amfani da"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Binciken Wuri"
+#~ msgid "Search Location"
+#~ msgstr "Binciken Wuri"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Share Wuri"
+#~ msgid "Delete Location"
+#~ msgstr "Share Wuri"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Buɗe Taswira"
+#~ msgid "Open Mapping"
+#~ msgstr "Buɗe Taswira"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "share"
+#~ msgid "clear"
+#~ msgstr "share"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Yi rijista don horo"
+#~ msgid "Register for Training"
+#~ msgstr "Yi rijista don horo"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Shiga Horo"
+#~ msgid "Join Training"
+#~ msgstr "Shiga Horo"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Shiga ciki"
+#~ msgid "Join in"
+#~ msgstr "Shiga ciki"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Share"
+#~ msgid "Clear"
+#~ msgstr "Share"

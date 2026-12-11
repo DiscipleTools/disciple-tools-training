@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "training\n"
-"POT-Creation-Date: 2026-11-23T20:32:12+00:00\n"
+"POT-Creation-Date: 2026-12-11T10:10:28+00:00\n"
 "PO-Revision-Date: 2024-11-06 14:41+0000\n"
 "Last-Translator: Cody Adams <izmirdeyabanci@gmail.com>\n"
 "Language-Team: Turkish <https://translate.disciple.tools/projects/disciple-"
@@ -20,8 +20,8 @@ msgid "Training Maps"
 msgstr "Eğitim Haritaları"
 
 #: metrics/mapbox-maps.php:31 metrics/mapbox-personal-maps.php:31
-#: post-type/module-base.php:29 post-type/module-base.php:462
-#: post-type/module-base.php:474 post-type/module-base.php:497
+#: post-type/module-base.php:29 post-type/module-base.php:463
+#: post-type/module-base.php:475 post-type/module-base.php:498
 msgid "Trainings"
 msgstr "Eğitimler"
 
@@ -41,35 +41,35 @@ msgstr "Eğitim Başladı"
 msgid "Training Completed"
 msgstr "Eğitim Bitti"
 
-#: post-type/module-base.php:28 post-type/module-base.php:496
+#: post-type/module-base.php:28 post-type/module-base.php:497
 msgid "Training"
 msgstr "Eğitim"
 
-#: post-type/module-base.php:71
+#: post-type/module-base.php:72
 msgid "Trainings Admin"
 msgstr "Eğitimler Yöneticisi"
 
-#: post-type/module-base.php:72
+#: post-type/module-base.php:73
 msgid "Admin access to all trainings"
 msgstr "Tüm eğitimlere yönetici erişimi"
 
-#: post-type/module-base.php:77
+#: post-type/module-base.php:78
 msgid "Multiplier"
 msgstr "Çarpan"
 
-#: post-type/module-base.php:84
+#: post-type/module-base.php:85
 msgid "Disciple.Tools Admin"
 msgstr "Disciple.Tools Yöneticisi"
 
-#: post-type/module-base.php:91
+#: post-type/module-base.php:92
 msgid "Administrator"
 msgstr "Yönetici"
 
-#: post-type/module-base.php:128
+#: post-type/module-base.php:129
 msgid "Tags"
 msgstr "Etiketler"
 
-#: post-type/module-base.php:129
+#: post-type/module-base.php:130
 msgctxt "Optional Documentation"
 msgid ""
 "A useful way to group related items and can be used to filter the records"
@@ -77,104 +77,104 @@ msgstr ""
 "İlgili öğeleri gruplandırmanın yararlı bir yolu ve kayıtları filtrelemek "
 "için kullanılabilir"
 
-#: post-type/module-base.php:136
+#: post-type/module-base.php:137
 msgid "Follow"
 msgstr "Takip et"
 
-#: post-type/module-base.php:143
+#: post-type/module-base.php:144
 msgid "Un-Follow"
 msgstr "Takip Etmeyi Kaldır"
 
-#: post-type/module-base.php:149
+#: post-type/module-base.php:150
 msgid "Tasks"
 msgstr "Görevler"
 
-#: post-type/module-base.php:163
+#: post-type/module-base.php:164
 msgctxt "Training Status label"
 msgid "New"
 msgstr "Yeni"
 
-#: post-type/module-base.php:164
+#: post-type/module-base.php:165
 msgctxt "Training Status field description"
 msgid "New training added to the system"
 msgstr "Sisteme yeni eğitim eklendi"
 
-#: post-type/module-base.php:168
+#: post-type/module-base.php:169
 msgctxt "Training Status label"
 msgid "Proposed"
 msgstr "Önerilen"
 
-#: post-type/module-base.php:169
+#: post-type/module-base.php:170
 msgctxt "Training Status field description"
 msgid "This training has been proposed and is in initial conversations"
 msgstr "Bu eğitim önerildi ve ilk görüşmelerde"
 
-#: post-type/module-base.php:173
+#: post-type/module-base.php:174
 msgctxt "Training Status label"
 msgid "Scheduled"
 msgstr "Planlandı"
 
-#: post-type/module-base.php:174
+#: post-type/module-base.php:175
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar."
 msgstr "Bu eğitim takvimde onaylanmıştır."
 
-#: post-type/module-base.php:178
+#: post-type/module-base.php:179
 msgctxt "Training Status label"
 msgid "In Progress"
 msgstr "Devam etmekte"
 
-#: post-type/module-base.php:179
+#: post-type/module-base.php:180
 msgctxt "Training Status field description"
 msgid "This training is confirmed, on the calendar, or currently active."
 msgstr "Bu eğitim takvimde onaylanmıştır veya şu anda aktiftir."
 
-#: post-type/module-base.php:183
+#: post-type/module-base.php:184
 msgctxt "Training Status label"
 msgid "Complete"
 msgstr "Tamamlayınız"
 
-#: post-type/module-base.php:184
+#: post-type/module-base.php:185
 msgctxt "Training Status field description"
 msgid "This training has successfully completed"
 msgstr "Bu eğitim başarıyla tamamlandı"
 
-#: post-type/module-base.php:188
+#: post-type/module-base.php:189
 msgctxt "Training Status label"
 msgid "Paused"
 msgstr "Duraklatıldı"
 
-#: post-type/module-base.php:189
+#: post-type/module-base.php:190
 msgctxt "Training Status field description"
 msgid ""
 "This contact is currently on hold. It has potential of getting scheduled in "
 "the future."
 msgstr "Bu kişi şu anda beklemede. Gelecekte planlanma potansiyeline sahiptir."
 
-#: post-type/module-base.php:193
+#: post-type/module-base.php:194
 msgctxt "Training Status label"
 msgid "Closed"
 msgstr "Kapalı"
 
-#: post-type/module-base.php:194
+#: post-type/module-base.php:195
 msgctxt "Training Status field description"
 msgid "This training is no longer going to happen."
 msgstr "Bu eğitim artık olmayacak."
 
-#: post-type/module-base.php:202
+#: post-type/module-base.php:203
 msgid "Assigned To"
 msgstr "Atandı"
 
-#: post-type/module-base.php:203
+#: post-type/module-base.php:204
 msgid ""
 "Select the main person who is responsible for reporting on this training."
 msgstr "Bu eğitim hakkında rapor vermekten sorumlu asıl kişiyi seçin."
 
-#: post-type/module-base.php:210
+#: post-type/module-base.php:211
 msgid "Training Coach / Church Planter"
 msgstr "Eğitim Koçu / Kilise Ekici"
 
-#: post-type/module-base.php:211
+#: post-type/module-base.php:212
 msgctxt "Optional Documentation"
 msgid ""
 "The person who planted and/or is coaching this training. Only one person can "
@@ -185,59 +185,59 @@ msgstr ""
 "kişi atanabilirken, birden fazla kişi bu eğitimin koçu / kilise "
 "yetiştiricisi olabilir."
 
-#: post-type/module-base.php:223
+#: post-type/module-base.php:224
 msgid "Requires Update"
 msgstr "Güncelleme Gerekiyor"
 
-#: post-type/module-base.php:229
+#: post-type/module-base.php:230
 msgid "Video Link"
 msgstr "Video bağlantısı"
 
-#: post-type/module-base.php:230
+#: post-type/module-base.php:231
 msgctxt "Optional Documentation"
 msgid "Link to video chat service"
 msgstr "Görüntülü sohbet hizmetine bağlantı"
 
-#: post-type/module-base.php:237
+#: post-type/module-base.php:238
 msgid "Notes"
 msgstr "Notlar"
 
-#: post-type/module-base.php:238
+#: post-type/module-base.php:239
 msgctxt "Optional Documentation"
 msgid "Notes on when the trainings will happen"
 msgstr "Eğitimlerin ne zaman yapılacağına dair notlar"
 
-#: post-type/module-base.php:247 post-type/module-base.php:510
+#: post-type/module-base.php:248 post-type/module-base.php:511
 msgid "Meeting Times"
 msgstr "Buluşma Saatleri"
 
-#: post-type/module-base.php:296 post-type/module-base.php:305
+#: post-type/module-base.php:297 post-type/module-base.php:306
 msgid "Locations"
 msgstr "Konumlar"
 
-#: post-type/module-base.php:297 post-type/module-base.php:306
+#: post-type/module-base.php:298 post-type/module-base.php:307
 msgctxt "Optional Documentation"
 msgid "The general location where this contact is located."
 msgstr "Bu kişinin bulunduğu genel konum."
 
-#: post-type/module-base.php:314
+#: post-type/module-base.php:315
 msgid "Address"
 msgstr "Adres"
 
-#: post-type/module-base.php:334
+#: post-type/module-base.php:335
 msgid "Parent Training"
 msgstr "Ebeveyn Eğitimi"
 
-#: post-type/module-base.php:335
+#: post-type/module-base.php:336
 msgctxt "Optional Documentation"
 msgid "A training that launched this training."
 msgstr "Bu eğitimi başlatan bir eğitim."
 
-#: post-type/module-base.php:345
+#: post-type/module-base.php:346
 msgid "Peer Training"
 msgstr "Akran Eğitimi"
 
-#: post-type/module-base.php:346
+#: post-type/module-base.php:347
 msgctxt "Optional Documentation"
 msgid ""
 "A related training that isn't a parent/child in relationship. It might "
@@ -246,47 +246,47 @@ msgstr ""
 "Ebeveyn / çocuk ilişkisi olmayan ilgili bir eğitim. İşbirliği yapılan, "
 "birleşmek üzere olan, yakın zamanda bölünen vb. Eğitimleri gösterebilir."
 
-#: post-type/module-base.php:356
+#: post-type/module-base.php:357
 msgid "Child Training"
 msgstr "Çocuk Eğitimi"
 
-#: post-type/module-base.php:357
+#: post-type/module-base.php:358
 msgctxt "Optional Documentation"
 msgid "A training that has been birthed out of this training."
 msgstr "Bu eğitimden doğan bir eğitim."
 
-#: post-type/module-base.php:367 post-type/module-base.php:509
-#: post-type/module-base.php:543
+#: post-type/module-base.php:368 post-type/module-base.php:510
+#: post-type/module-base.php:544
 msgid "Member List"
 msgstr "Üye Listesi"
 
-#: post-type/module-base.php:368
+#: post-type/module-base.php:369
 msgctxt "Optional Documentation"
 msgid "The contacts who are members of this training."
 msgstr "Bu eğitime üye olan kişiler."
 
-#: post-type/module-base.php:378
+#: post-type/module-base.php:379
 msgid "Leaders"
 msgstr "Liderler"
 
-#: post-type/module-base.php:388
+#: post-type/module-base.php:389
 msgid "People Groups"
 msgstr "Kişi Grupları"
 
-#: post-type/module-base.php:389
+#: post-type/module-base.php:390
 msgctxt "Optional Documentation"
 msgid "The people trainings represented by this training."
 msgstr "Bu eğitimin temsil ettiği insan eğitimleri."
 
-#: post-type/module-base.php:398
+#: post-type/module-base.php:399
 msgid "Groups"
 msgstr "Gruplar"
 
-#: post-type/module-base.php:410
+#: post-type/module-base.php:411
 msgid "Member Count"
 msgstr "Üye Sayısı"
 
-#: post-type/module-base.php:411 post-type/module-base.php:418
+#: post-type/module-base.php:412 post-type/module-base.php:419
 msgctxt "Optional Documentation"
 msgid ""
 "The number of members in this training. It will automatically be updated "
@@ -299,50 +299,50 @@ msgstr ""
 "sistemde olmayan ancak aynı zamanda eğitimin üyesi olan kişileri de içerecek "
 "şekilde değiştirin."
 
-#: post-type/module-base.php:417
+#: post-type/module-base.php:418
 msgid "Leader Count"
 msgstr "Lider Sayısı"
 
-#: post-type/module-base.php:427
+#: post-type/module-base.php:428
 msgid "Training as Leader"
 msgstr "Lider Olarak Eğitim"
 
-#: post-type/module-base.php:428
+#: post-type/module-base.php:429
 msgctxt "Optional Documentation"
 msgid "Leader of a training"
 msgstr "Bir eğitimin lideri"
 
-#: post-type/module-base.php:439
+#: post-type/module-base.php:440
 msgid "Training as Participant"
 msgstr "Katılımcı Olarak Eğitim"
 
-#: post-type/module-base.php:440
+#: post-type/module-base.php:441
 msgctxt "Optional Documentation"
 msgid "Participant in a training."
 msgstr "Bir eğitime katılan kişi."
 
-#: post-type/module-base.php:511
+#: post-type/module-base.php:512
 msgid "Other"
 msgstr "Diğer"
 
-#: post-type/module-base.php:546
+#: post-type/module-base.php:547
 msgid "Create"
 msgstr "Oluşturmak"
 
-#: post-type/module-base.php:551
+#: post-type/module-base.php:552
 msgid "Select"
 msgstr "Seçiniz"
 
-#: post-type/module-base.php:556
+#: post-type/module-base.php:557
 msgid "To add new members, click on 'Create' or 'Select'."
 msgstr "Yeni üye eklemek için 'Oluştur' veya 'Seç' üzerine tıklayın."
 
-#: post-type/module-base.php:561
+#: post-type/module-base.php:562
 msgctxt "Add members modal"
 msgid "Add members from existing contacts"
 msgstr "Mevcut kişilerden üye ekleyin"
 
-#: post-type/module-base.php:562
+#: post-type/module-base.php:563
 msgctxt "Add members modal"
 msgid ""
 "In the 'Member List' field, type the name of an existing contact to add them "
@@ -351,137 +351,111 @@ msgstr ""
 "'Üye Listesi' alanına, bu eğitime eklemek için mevcut bir kişinin adını "
 "yazın."
 
-#: post-type/module-base.php:574
+#: post-type/module-base.php:575
 msgid "Close"
 msgstr "Kapat"
 
-#: post-type/module-base.php:713
+#: post-type/module-base.php:765
 #, php-format
 msgid "Removed %1$s: {%2$s}"
 msgstr "%1$s kaldırıldı: {%2$s}"
 
-#: post-type/module-base.php:716
+#: post-type/module-base.php:768
 #, php-format
 msgid "Added %1$s: {%2$s}"
 msgstr "%1$s eklendi: {%2$s}"
 
-#: post-type/module-base.php:719
+#: post-type/module-base.php:771
 #, php-format
 msgid "Updated %1$s: {%2$s} to {%3$s}"
 msgstr "%1$s güncellendi: {%2$s}, {%3$s} olarak"
 
-#: post-type/module-base.php:804
+#: post-type/module-base.php:860
 msgctxt "List Filters"
 msgid "Assigned to me"
 msgstr "Beni görevlendirdi"
 
-#: post-type/module-base.php:812
+#: post-type/module-base.php:868
 msgctxt "List Filters"
 msgid "All"
 msgstr "Herşey"
 
-#: post-type/module-base.php:871
+#: post-type/module-base.php:927
 msgctxt "List Filters"
 msgid "Default Filters"
 msgstr "Varsayılan Filtreler"
 
-#: post-type/module-public-calendar.php:85
-msgid "Reports"
-msgstr "Raporlar"
+#~ msgid "Reports"
+#~ msgstr "Raporlar"
 
-#: post-type/module-public-calendar.php:121
-msgid "Total Groups"
-msgstr "Toplam Gruplar"
+#~ msgid "Total Groups"
+#~ msgstr "Toplam Gruplar"
 
-#: post-type/module-public-calendar.php:122
-msgid "Total Baptisms"
-msgstr "Toplam Vaftizler"
+#~ msgid "Total Baptisms"
+#~ msgstr "Toplam Vaftizler"
 
-#: post-type/module-public-calendar.php:123
-msgid "Countries"
-msgstr "Ülkeler"
+#~ msgid "Countries"
+#~ msgstr "Ülkeler"
 
-#: post-type/module-public-calendar.php:124
-msgid "States"
-msgstr "Eyaletler"
+#~ msgid "States"
+#~ msgstr "Eyaletler"
 
-#: post-type/module-public-calendar.php:125
-msgid "Counties"
-msgstr "İlçeler"
+#~ msgid "Counties"
+#~ msgstr "İlçeler"
 
-#: post-type/module-public-calendar.php:432
-#: post-type/module-registration.php:383
-msgid "Add"
-msgstr "Ekle"
+#~ msgid "Add"
+#~ msgstr "Ekle"
 
-#: post-type/module-registration.php:31
-msgid "Magic Links"
-msgstr "Sihirli Bağlantılar"
+#~ msgid "Magic Links"
+#~ msgstr "Sihirli Bağlantılar"
 
-#: post-type/module-registration.php:59
-msgid "copy link"
-msgstr "Bağlantıyı kopyala"
+#~ msgid "copy link"
+#~ msgstr "Bağlantıyı kopyala"
 
-#: post-type/module-registration.php:61
-msgid "edit form"
-msgstr "formu düzenle"
+#~ msgid "edit form"
+#~ msgstr "formu düzenle"
 
-#: post-type/module-registration.php:63
-msgid "report"
-msgstr "bildiri"
+#~ msgid "report"
+#~ msgstr "bildiri"
 
-#: post-type/module-registration.php:67
-msgid "create link"
-msgstr "bağlantı oluştur"
+#~ msgid "create link"
+#~ msgstr "bağlantı oluştur"
 
-#: post-type/module-registration.php:114
-msgid "link"
-msgstr "bağlantı"
+#~ msgid "link"
+#~ msgstr "bağlantı"
 
-#: post-type/module-registration.php:116
-msgid "show on calendar"
-msgstr "takvimde göster"
+#~ msgid "show on calendar"
+#~ msgstr "takvimde göster"
 
-#: post-type/module-registration.php:118
-msgid "open registration"
-msgstr "açık kayıt "
+#~ msgid "open registration"
+#~ msgstr "açık kayıt "
 
-#: post-type/module-registration.php:264
-msgid "add"
-msgstr "Ekle"
+#~ msgid "add"
+#~ msgstr "Ekle"
 
-#: post-type/module-registration.php:265
-msgid "Use"
-msgstr "Kullanım"
+#~ msgid "Use"
+#~ msgstr "Kullanım"
 
-#: post-type/module-registration.php:266 post-type/module-registration.php:693
-msgid "Search Location"
-msgstr "Konum Ara"
+#~ msgid "Search Location"
+#~ msgstr "Konum Ara"
 
-#: post-type/module-registration.php:267
-msgid "Delete Location"
-msgstr "Konumu Sil"
+#~ msgid "Delete Location"
+#~ msgstr "Konumu Sil"
 
-#: post-type/module-registration.php:268
-msgid "Open Mapping"
-msgstr "Eşlemeyi Aç"
+#~ msgid "Open Mapping"
+#~ msgstr "Eşlemeyi Aç"
 
-#: post-type/module-registration.php:269
-msgid "clear"
-msgstr "temizle"
+#~ msgid "clear"
+#~ msgstr "temizle"
 
-#: post-type/module-registration.php:382
-msgid "Register for Training"
-msgstr "Eğitim için Kaydolun"
+#~ msgid "Register for Training"
+#~ msgstr "Eğitim için Kaydolun"
 
-#: post-type/module-registration.php:384
-msgid "Join Training"
-msgstr "Eğitime Katılın"
+#~ msgid "Join Training"
+#~ msgstr "Eğitime Katılın"
 
-#: post-type/module-registration.php:385
-msgid "Join in"
-msgstr "Katıl"
+#~ msgid "Join in"
+#~ msgstr "Katıl"
 
-#: post-type/module-registration.php:698
-msgid "Clear"
-msgstr "Temizle"
+#~ msgid "Clear"
+#~ msgstr "Temizle"
