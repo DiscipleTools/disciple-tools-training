@@ -33,11 +33,3 @@ add_filter( 'dt_post_type_modules', function( $modules ){
 
 require_once 'module-base.php';
 DT_Training_Base::instance();
-
-//@todo Add Registration Module
-//require_once 'module-registration.php';
-//DT_Training_App_Registration_Module::instance();
-
-// @todo Add Public Calendar Module
-//require_once 'module-public-calendar.php';
-// DT_Training_App_Calendar_Module::instance();
