@@ -627,6 +627,10 @@ class DT_Training_Base extends DT_Module_Base {
                     if ( isset( $field['key'] ) && ( !is_string( $field['key'] ) || !preg_match( '/^meeting_times_[A-Za-z0-9_-]+\z/', $field['key'] ) ) ) {
                         return new WP_Error( __FUNCTION__, 'malformed key on: meeting_times', [ 'status' => 400 ] );
                     }
+                    // the value is read back through dt_format_date(), so it must be a timestamp or a parseable date string
+                    if ( isset( $field['value'] ) && !is_numeric( $field['value'] ) && ( !is_string( $field['value'] ) || strtotime( $field['value'] ) === false ) ) {
+                        return new WP_Error( __FUNCTION__, 'malformed value on: meeting_times', [ 'status' => 400 ] );
+                    }
                 }
 
                 foreach ( $fields['meeting_times'] ?? [] as $field ){
